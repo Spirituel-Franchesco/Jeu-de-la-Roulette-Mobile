@@ -74,4 +74,4 @@
 
 1. **Cloner le projet**
    ```bash
-   git clone https://github.com/ton-utilisateur/OsullivanStore.git
+   git clone https://github.com/Spirituel-Franchesco/Jeu-de-la-Roulette-Mobile.git
